@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Nouvelles Guardian</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="menu_search">Recherche</string>
+    <string name="menu_favourites">Favoris</string>
+    <string name="menu_about">À propos</string>
+    <string name="menu_help">Aide</string>
+    <string name="help_title">Instructions d\'aide</string>
+    <string name="ok">OK</string>
+    <string name="about_description">Recherchez des articles de l\'API The Guardian, lisez-les dans votre navigateur et enregistrez vos favoris hors ligne.</string>
+    <string name="help_about">Utilisez la barre d\'outils supérieure ou le tiroir de navigation à gauche pour passer entre Recherche, Favoris et À propos.</string>
+    <string name="search_hint">Entrez un sujet (ex. Tesla)</string>
+    <string name="search_button">Rechercher</string>
+    <string name="empty_search_warning">Veuillez entrer un terme de recherche</string>
+    <string name="no_results">Aucun article trouvé</string>
+    <string name="help_search">Entrez un mot-clé et appuyez sur Rechercher pour charger des articles. Appuyez sur un résultat pour voir les détails ou l\'enregistrer.</string>
+    <string name="detail_title">Détails de l\'article</string>
+    <string name="section_label">Section :</string>
+    <string name="url_label">Lien de l\'article (Appuyez pour ouvrir) :</string>
+    <string name="save_favourite">Ajouter aux favoris</string>
+    <string name="delete_favourite">Supprimer des favoris</string>
+    <string name="saved_toast">Article enregistré dans les favoris</string>
+    <string name="deleted_snackbar">Article supprimé des favoris</string>
+    <string name="help_detail">Appuyez sur l\'URL pour ouvrir l\'article dans votre navigateur, ou utilisez le bouton pour enregistrer ou supprimer cet article.</string>
+    <string name="help_favourites">Appuyez sur un article enregistré pour voir ses détails, ouvrir son lien ou le supprimer de vos favoris.</string>
+</resources>

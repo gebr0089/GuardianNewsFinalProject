@@ -1,3 +1,26 @@
 <resources>
-    <string name="app_name">GuardianNewsFinalProject</string>
+    <string name="app_name">Guardian News</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="menu_search">Search</string>
+    <string name="menu_favourites">Favourites</string>
+    <string name="menu_about">About</string>
+    <string name="menu_help">Help</string>
+    <string name="help_title">Help Instructions</string>
+    <string name="ok">OK</string>
+    <string name="about_description">Search news articles from The Guardian API, read full stories in your browser, and save favourites offline.</string>
+    <string name="help_about">Use the top Toolbar or left Navigation Drawer to switch between Search, Favourites, and About.</string>
+    <string name="search_hint">Enter search topic (e.g. Tesla)</string>
+    <string name="search_button">Search</string>
+    <string name="empty_search_warning">Please enter a search term</string>
+    <string name="no_results">No articles found</string>
+    <string name="help_search">Enter a keyword and tap Search to load articles from The Guardian. Tap any result to view details or save it to Favourites.</string>
+    <string name="detail_title">Article Details</string>
+    <string name="section_label">Section:</string>
+    <string name="url_label">Article Link (Tap to open in browser):</string>
+    <string name="save_favourite">Save to Favourites</string>
+    <string name="delete_favourite">Delete from Favourites</string>
+    <string name="saved_toast">Article saved to Favourites</string>
+    <string name="deleted_snackbar">Article deleted from Favourites</string>
+    <string name="help_detail">Tap the URL to open the full article in your web browser, or use the button below to save or delete this article.</string>
+    <string name="help_favourites">Tap any saved article to view its details, open its link, or delete it from your Favourites database.</string>
 </resources>
